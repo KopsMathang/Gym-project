@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "slideshow-1",
+      "description": "Woman lifting weights in a gym.",
+      "imageUrl": "https://images.unsplash.com/photo-1614091245646-b8b2afa2906d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHdlaWdodHN8ZW58MHx8fHwxNzYxNzc5MDc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman weights"
+    },
+    {
+      "id": "slideshow-2",
+      "description": "Man doing pull-ups.",
+      "imageUrl": "https://images.unsplash.com/photo-1597452485670-5f32106899c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYW4lMjBwdWxsdXBzfGVufDB8fHx8MTc2MTc3OTA3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man pullups"
+    },
+    {
+      "id": "slideshow-3",
+      "description": "Group fitness class.",
+      "imageUrl": "https://images.unsplash.com/photo-1597076545399-91a3ff0e71b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmaXRuZXNzJTIwY2xhc3N8ZW58MHx8fHwxNzYxNzc5MDc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness class"
+    },
+    {
+      "id": "slideshow-4",
+      "description": "Interior of a modern gym.",
+      "imageUrl": "https://images.unsplash.com/photo-1599121118834-14b8ab00020c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxneW0lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjE3NzkwNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gym interior"
+    },
+    {
+      "id": "owner-bio",
+      "description": "Portrait of the gym owner, Prudence.",
+      "imageUrl": "https://images.unsplash.com/photo-1598625873873-52f9aefd7d9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzYxNjc1NzM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    }
+  ]
+}
